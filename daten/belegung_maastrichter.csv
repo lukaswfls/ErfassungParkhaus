@@ -857,3 +857,4 @@ abruf_zeit,stand_quelle,frei,tendenz,quelle,status
 2027-01-01 23:15,2027-01-01 23:04,465,gleichbleibend,koeln.de,ok
 2027-01-02 03:49,2027-01-02 03:33,503,gleichbleibend,koeln.de,ok
 2027-01-02 10:59,,,,,fehler: aus_json: Stand veraltet (2024-03-18 09:44) | aus_html: Werte auf koeln.de nicht gefunden (Seitenaufbau geaendert?)
+2027-01-02 17:51,2027-01-02 17:38,191,gleichbleibend,koeln.de,ok
